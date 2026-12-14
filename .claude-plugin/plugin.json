@@ -1,0 +1,19 @@
+{
+  "name": "substance",
+  "displayName": "Substance",
+  "version": "0.1.0",
+  "description": "Short, precise answers that keep every load-bearing detail.",
+  "author": {
+    "name": "craft4joy"
+  },
+  "homepage": "https://github.com/craft4joy/output-style-substance",
+  "repository": "https://github.com/craft4joy/output-style-substance",
+  "license": "MIT",
+  "keywords": [
+    "output-style",
+    "brevity",
+    "claude-code",
+    "opencode"
+  ],
+  "defaultEnabled": true
+}

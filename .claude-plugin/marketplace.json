@@ -1,0 +1,17 @@
+{
+  "name": "output-style-substance",
+  "description": "Substance: short, precise answers that keep every load-bearing detail. Ships the same style for Claude Code and OpenCode.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "craft4joy"
+  },
+  "plugins": [
+    {
+      "name": "substance",
+      "displayName": "Substance",
+      "source": "./",
+      "description": "Short, precise answers that keep every load-bearing detail. Applies automatically while enabled.",
+      "version": "0.1.0"
+    }
+  ]
+}

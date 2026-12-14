@@ -1,0 +1,28 @@
+{
+  "name": "opencode-output-style-substance",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Substance output style for OpenCode: short, precise answers that keep every load-bearing detail.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/craft4joy/output-style-substance.git"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "output-styles"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
